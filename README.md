@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abhay Sharma 👋
 
-<!--
-**sharmaabhay42291-code/sharmaabhay42291-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student at **Amity University Madhya Pradesh**, passionate about web development, problem solving, and building real-world projects.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Interests
+- **Languages:** Java, JavaScript, HTML, CSS
+- **Web & App Development:** MERN Stack, Android Development
+- **Core CS:** Data Structures & Algorithms, Blockchain, Cyber Forensics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- **[100-days-challenge-of-dsa-by-love-bubber](https://github.com/sharmaabhay42291-code/100-days-challenge-of-dsa-by-love-bubber)** – Tracking my daily DSA practice and problem-solving journey.
+- **[Web-deployment-All-in-one-](https://github.com/sharmaabhay42291-code/Web-deployment-All-in-one-)** – Web development and deployment practice projects.
+- **[VAIRAGI-](https://github.com/sharmaabhay42291-code/VAIRAGI-)** – My latest collaborative CSS/web project.
+
+### 📫 Connect with Me
+- **Email:** sharmaabhay42291@gmail.com
+- **Location:** Gwalior, India
